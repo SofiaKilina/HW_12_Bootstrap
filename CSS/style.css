@@ -1,0 +1,32 @@
+.block {
+    height: 150px;
+    font-size: 5em;
+    color: white;
+    text-shadow: 0.05em 0.05em 0.05em black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.blue {
+    background-color: blue;
+}
+
+.red {
+    background-color: red;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
